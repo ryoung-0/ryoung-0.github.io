@@ -11,20 +11,20 @@ locale                   : "en-US"
 title                    : "Raymond Young"
 title_separator          : "-"
 name                     : &name "Raymond Young"
-description              : &description "Postdoc @ UMich"
+description              : &description "Schmidt AI in Science Postdoctoral Fellow, University of Michigan. Marine robotics and ocean observing."
 url                      : https://ryoung-0.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "ryoung-0..github.io"
+repository               : "ryoung-0/ryoung-0.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "headshot.jpeg"
+  avatar           : "headshot_crop.jpg"
   name             : "Ray Young"
   pronouns         : # example: "she/her"  
-  bio              : "Postdoc @ UMich"
+  bio              : "Schmidt AI in Science Postdoctoral Fellow"
   location         : "Ann Arbor, MI"
   employer         : "University of Michigan"
   uri              : # URL
@@ -108,7 +108,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true      # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
@@ -281,7 +281,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: America/Detroit # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins

@@ -1,0 +1,108 @@
+/* ==========================================================================
+   Research page
+   ========================================================================== */
+
+.research-item {
+  display: flex;
+  gap: 1.5em;
+  align-items: flex-start;
+  margin: 1.5em 0 2.5em;
+  padding-bottom: 2em;
+  border-bottom: 1px solid $border-color;
+
+  &:last-of-type { border-bottom: none; }
+}
+
+.research-item__media {
+  flex: 0 0 42%;
+  min-width: 0;
+  max-width: 100%;
+
+  img {
+    width: 100%;
+    border: 1px solid $border-color;
+    border-radius: 4px;
+  }
+}
+
+.research-item__body {
+  flex: 1 1 0;
+  min-width: 0;
+
+  h3 { margin-top: 0; }
+  p { font-size: 0.9em; margin-bottom: 0.6em; }
+}
+
+.research-item__cite {
+  font-size: 0.85em;
+  color: $gray;
+}
+
+.research-item__links a { margin-right: 0.5em; }
+
+@media (max-width: 768px) {
+  .research-item { flex-direction: column; align-items: stretch; }
+  .research-item__media { flex-basis: auto; width: 100%; }
+}
+
+.pub-list li {
+  font-size: 0.85em;
+  margin-bottom: 0.6em;
+}
+
+/* Sidebar links: no "Follow" dropdown button; show links inline on small screens */
+@media (max-width: 1023px) {
+  .author__urls-wrapper .author__urls {
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 0 1em;
+    position: static;
+    margin: 0.5em 0 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    &:before, &:after { display: none; }
+  }
+}
+
+/* Research page: on wide screens, use the empty right-hand gutter and give figures more room */
+@include breakpoint($large) {
+  .page:has(.research-item) {
+    padding-right: 0;
+    width: calc(100% * 10 / 12);
+  }
+  .research-item__media { flex-basis: 50%; }
+}
+
+/* Home page fieldwork photos */
+.photo-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75em;
+  margin-top: 1.5em;
+
+  img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  @media (max-width: 600px) { grid-template-columns: 1fr; }
+}
+
+.page__content .photo-row figure {
+  display: block;
+  margin: 0;
+
+  img { margin-bottom: 0; }
+
+  figcaption {
+    margin: 0.25em 0 0;
+    font-family: $sans-serif;
+    font-size: 0.8em;
+    text-align: center;
+    color: $gray;
+  }
+}
