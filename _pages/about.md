@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I build autonomy for marine robots so that they can operate intelligently, efficiently, and safely in dynamic environments that are poorly understood, change faster than they can be mapped, and are beyond easy human intervention. My work focuses on **optimal path planning** and **adaptive sampling**, combining methods from optimal control, estimation, and machine learning with high-resolution ocean models. Broadly, I am interested in developing the autonomy that will enable next-generation ocean observing systems.
+I build autonomy for marine robots so that they can operate intelligently, efficiently, and safely in dynamic environments that are poorly understood, change faster than they can be mapped, and are beyond easy human intervention. My work focuses on **optimal path planning** and **adaptive sampling**, combining methods from optimal control, estimation, and machine learning with high-resolution ocean models. More broadly, I am interested in how teams of robots can work together in next-generation ocean observing systems.
 
 Currently, I am an [Eric and Wendy Schmidt AI in Science Postdoctoral Fellow](https://midas.umich.edu/) at the University of Michigan, co-mentored by [Alan Papalia](https://robex.engin.umich.edu/) (robotics) and [Brian Arbic](https://arbic.earth.lsa.umich.edu/) (physical oceanography). I completed my Ph.D. in Oceanography (Applied Ocean Science) at Scripps Institution of Oceanography, UC San Diego, advised by Sophia Merrifield in the Coastal Observing Research and Development Center ([CORDC](https://cordc.ucsd.edu/)). Before that, I received my M.S. and B.S. in Mechanical Engineering from UC San Diego.
 
