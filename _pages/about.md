@@ -28,4 +28,4 @@ Alongside working in simulation and on theory, I have spent quite a lot of time 
   </figure>
 </div>
 
-If you are interested in my work or potential collaborations, let's connect! Feel free to reach out by [email](mailto:rayyoung@umich.edu).
+If we have common interests, let's connect! Please reach out by [email](mailto:rayyoung@umich.edu).
